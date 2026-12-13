@@ -149,17 +149,13 @@ Hybrid medical search engine combining BM25 and semantic retrieval for Indonesia
 Projects developed as part of coursework at Universitas Trunojoyo Madura.
 
 - [SI-KP — Internship Information System](https://github.com/ZekkCode/SI-KP)
+- [AIRA — Outpatient Queue Management](https://github.com/ZekkCode/AIRA)
 - [Village Reporting & Suggestion System](https://github.com/ZekkCode/Sistem-Informasi-Lapor-Saran-Desa)
 - [CEHATI Medical Search Engine](https://github.com/ZekkCode/cehati-web-search-engine)
 - [TOEL.id Online TOEFL Test](https://github.com/ZekkCode/OnlineTest-TOEFL_DPW)
 - [Student Performance Data Mining](https://github.com/ZekkCode/Pendata)
 - [DIPS — Distributed Image Processing Service](https://github.com/ZekkCode/dips-sister)
 - [COCOK — Distributed Recommender System](https://github.com/ZekkCode/COCOK)
-- [Information Retrieval](https://github.com/ZekkCode/information-retrieval)
-- [Web Application Programming](https://github.com/ZekkCode/2025-2026_Gasal_PAW_B)
-- [PAW CRUD Practice](https://github.com/ZekkCode/PAW-P12_CRUD)
-- [Discrete Mathematics Project](https://github.com/ZekkCode/MathDiskret)
-- [Campus Project Archive](https://github.com/ZekkCode/Bank-TugasProject-Kuliah)
 
 ### 🤝 Collaboration & Community
 
@@ -167,13 +163,6 @@ Projects developed as part of coursework at Universitas Trunojoyo Madura.
 - [Informatics 2024 Community Website](https://github.com/ZekkCode/Web_Angkatan2024)
 - [WebGarden LiaAka](https://github.com/ZekkCode/WebGarden-LiaAka)
 
-### 🧪 Learning & Experiments
-
-- [Introduction to Git](https://github.com/ZekkCode/skills-introduction-to-git)
-- [Introduction to CodeQL](https://github.com/ZekkCode/skills-introduction-to-codeql)
-- [Communicating Using Markdown](https://github.com/ZekkCode/skills-communicate-using-markdown)
-- [Programming Fundamentals Practice](https://github.com/ZekkCode/P04-Form-Array-Looping-Branching)
-- [Discrete Mathematics Tutorial](https://github.com/ZekkCode/TutorialMathDiskret)
 
 ## 🎯 Areas of Interest
 
