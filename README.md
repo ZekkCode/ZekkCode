@@ -8,7 +8,7 @@
 
 <h3 align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=F7C948&center=true&vCenter=true&width=650&lines=UI%2FUX+Designer+%F0%9F%8E%A8;Frontend+Developer+%F0%9F%92%BB;AI-Powered+Web+Products+%E2%9C%A8;Informatics+Engineering+Student+%F0%9F%8E%93" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=F7C948&center=true&vCenter=true&width=650&lines=Founder+%26+CEO+of+Arahin+Karier+%26+AKV;UI%2FUX+Designer+%F0%9F%8E%A8;Frontend+Developer+%F0%9F%92%BB;AI-Powered+Web+Products+%E2%9C%A8;Informatics+Engineering+Student+%F0%9F%8E%93" alt="Typing SVG" />
   </a>
 </h3>
 
@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <a href="https://zakariamp.my.id"><img src="https://img.shields.io/badge/Portfolio-zakariamp.my.id-0A66C2?style=flat-square&logo=vercel&logoColor=white" /></a>
+  <a href="https://www.zakariamp.my.id"><img src="https://img.shields.io/badge/Portfolio-zakariamp.my.id-0A66C2?style=flat-square&logo=vercel&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/zakariamp"><img src="https://img.shields.io/badge/LinkedIn-Zakaria%20Mujur%20Prasetyo-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:zakariamujur6@gmail.com"><img src="https://img.shields.io/badge/Email-zakariamujur6%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" /></a>
 </p>
@@ -33,13 +33,13 @@
 
 ## 👨🏻‍💻 About Me
 
-I am a **UI/UX Designer and Frontend Developer** building **AI-powered web products**, and an Informatics Engineering student at **Universitas Trunojoyo Madura**. I work with **Arah Karya Visual**, a creative studio based in Mojokerto, East Java, Indonesia.
+I am a **UI/UX Designer and Frontend Developer** building **AI-powered web products**, and an Informatics Engineering student at **Universitas Trunojoyo Madura**. I am the **Founder & CEO** of [**Arahin Karier**](https://karier.arahin.biz.id), an ATS CV editor and career service, and [**Arah Karya Visual**](https://karyavisual.arahin.biz.id), a creative studio based in Mojokerto, East Java, Indonesia. I also write at [**ZekkTech**](https://zekktech.biz.id).
 
 My work combines visual thinking with technical implementation: turning product ideas into clear, responsive interfaces and working web applications. I am open to **internships, collaboration, and freelance opportunities**.
 
 - Based in Mojokerto, East Java, Indonesia
 - Studying Informatics Engineering at Universitas Trunojoyo Madura
-- Working with Arah Karya Visual
+- Founder & CEO of Arahin Karier and Arah Karya Visual
 - Interested in UI/UX, frontend development, AI, data, and cloud technology
 - Open to internships, collaboration, and freelance opportunities
 
@@ -51,7 +51,7 @@ My work combines visual thinking with technical implementation: turning product 
 
 ### [Arahin Karier](https://github.com/ZekkCode/web-arahin_karier)
 
-**Production Career Platform · Live: [arahin-karier.zakariamp.id](https://arahin-karier.zakariamp.id)**
+**Production Career Platform · Live: [karier.arahin.biz.id](https://karier.arahin.biz.id)**
 
 ATS CV editor and career-services platform with cover-letter builder, CV services, order tracking, and an admin CMS.
 
@@ -86,7 +86,7 @@ AI lost-and-found system with Gemini embeddings, Supabase pgvector semantic matc
 
 ### [Arah Karya Visual](https://github.com/ZekkCode/web-homepage-akv)
 
-**Creative Studio Platform · Live: [akv.zakariamp.id](https://akv.zakariamp.id)**
+**Creative Studio Platform · Live: [karyavisual.arahin.biz.id](https://karyavisual.arahin.biz.id)**
 
 Official website of the Arah Karya Visual creative studio, with portfolio, services, pricing, and a Supabase admin CMS.
 
@@ -129,7 +129,7 @@ Hybrid medical search engine combining BM25 and semantic retrieval for Indonesia
 - [Arahin Karier](https://github.com/ZekkCode/web-arahin_karier)
 - [Arah Karya Visual Website](https://github.com/ZekkCode/web-homepage-akv)
 - [Personal Portfolio Website](https://github.com/ZekkCode/Portofolio_Web)
-- [Blog ZekkTech](https://github.com/ZekkCode/BlogZekkTech)
+- [ZekkTech Blog](https://zekktech.biz.id)
 - [ZekkTech WordPress Development](https://github.com/ZekkCode/ZekkTechWordpress)
 - [Zervis Media Automation](https://github.com/ZekkCode/zervis-md-media-downloader)
 - [ZEDD External Downloader Drive](https://github.com/ZekkCode/ZEDD-Zekk-External-Downloader-Drive)
@@ -177,9 +177,9 @@ Projects developed as part of coursework at Universitas Trunojoyo Madura.
 
 # 🇮🇩 Versi Bahasa Indonesia
 
-Halo, saya **Zakaria Mujur Prasetyo**, UI/UX Designer dan Frontend Developer yang membangun produk web berbasis AI. Saya mahasiswa Teknik Informatika di **Universitas Trunojoyo Madura**, berkarya bersama **Arah Karya Visual**, dan berdomisili di Mojokerto, Jawa Timur.
+Halo, saya **Zakaria Mujur Prasetyo**, UI/UX Designer dan Frontend Developer yang membangun produk web berbasis AI. Saya mahasiswa Teknik Informatika di **Universitas Trunojoyo Madura**, Founder & CEO [**Arahin Karier**](https://karier.arahin.biz.id) dan [**Arah Karya Visual**](https://karyavisual.arahin.biz.id), serta berdomisili di Mojokerto, Jawa Timur.
 
-Saya terbuka untuk kesempatan **magang, kolaborasi, dan freelance**. Project unggulan saya antara lain [Arahin Karier](https://arahin-karier.zakariamp.id), [Modulin](https://modulin-ai.my.id), [REFOUND](https://github.com/ZekkCode/REFOUND), [Arah Karya Visual](https://akv.zakariamp.id), aplikasi mobile TOMUGO, dan [CEHATI Medical Search Engine](https://github.com/ZekkCode/cehati-web-search-engine). Koleksi project lengkap dapat dilihat pada bagian [Project Collections](#-project-collections) di atas.
+Saya terbuka untuk kesempatan **magang, kolaborasi, dan freelance**. Project unggulan saya antara lain [Arahin Karier](https://karier.arahin.biz.id), [Modulin](https://modulin-ai.my.id), [REFOUND](https://github.com/ZekkCode/REFOUND), [Arah Karya Visual](https://karyavisual.arahin.biz.id), aplikasi mobile TOMUGO, dan [CEHATI Medical Search Engine](https://github.com/ZekkCode/cehati-web-search-engine). Koleksi project lengkap dapat dilihat pada bagian [Project Collections](#-project-collections) di atas.
 
 ---
 
@@ -195,7 +195,7 @@ Saya terbuka untuk kesempatan **magang, kolaborasi, dan freelance**. Project ung
 I am open to internships, project collaboration, freelance work, and opportunities related to UI/UX, frontend development, and AI-powered web products.
 
 <p align="center">
-  <a href="https://zakariamp.my.id"><img src="https://img.shields.io/badge/Portfolio-zakariamp.my.id-0A66C2?style=flat-square&logo=vercel&logoColor=white" /></a>
+  <a href="https://www.zakariamp.my.id"><img src="https://img.shields.io/badge/Portfolio-zakariamp.my.id-0A66C2?style=flat-square&logo=vercel&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/zakariamp"><img src="https://img.shields.io/badge/LinkedIn-Zakaria%20Mujur%20Prasetyo-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:zakariamujur6@gmail.com"><img src="https://img.shields.io/badge/Email-zakariamujur6%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" /></a>
 </p>
