@@ -7,19 +7,19 @@
 <h1 align="center">Zakaria Mujur Prasetyo</h1>
 
 <p align="center">
-  Founder & CEO of <a href="https://karier.arahin.biz.id"><strong>Arahin Karier</strong></a> and <a href="https://karyavisual.arahin.biz.id"><strong>Arah Karya Visual (AKV)</strong></a><br />
-  UI/UX Designer & Frontend Developer · Mojokerto, Indonesia
+  UI/UX Designer & Frontend Developer · Mojokerto, Indonesia<br />
+  Managing <a href="https://karier.arahin.biz.id"><strong>Arahin Karier</strong></a> and <a href="https://karyavisual.arahin.biz.id"><strong>Arah Karya Visual (AKV)</strong></a>
 </p>
 
 <h3 align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=F7C948&center=true&vCenter=true&width=650&lines=Founder+%26+CEO+of+Arahin+Karier+%26+AKV;UI%2FUX+Designer+%F0%9F%8E%A8;Frontend+Developer+%F0%9F%92%BB;AI-Powered+Web+Products+%E2%9C%A8;Informatics+Engineering+Student+%F0%9F%8E%93" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=F7C948&center=true&vCenter=true&width=650&lines=UI%2FUX+Designer+%F0%9F%8E%A8;Frontend+Developer+%F0%9F%92%BB;AI-Powered+Web+Products+%E2%9C%A8;Informatics+Engineering+Student+%F0%9F%8E%93" alt="Typing SVG" />
   </a>
 </h3>
 
 <p align="center">
   <img src="image-1.png" height="180" alt="Zakaria Mujur Prasetyo, UI/UX Designer and Frontend Developer" />&nbsp;&nbsp;
-  <img src="image-2.png" height="180" alt="Zakaria Mujur Prasetyo, Founder of Arahin Karier and Arah Karya Visual" />
+  <img src="image-2.png" height="180" alt="Illustration of a developer desk with a laptop, books, and coffee" />
 </p>
 
 <p align="center">
@@ -29,7 +29,7 @@
 </p>
 
 <p align="center">
-  <a href="#-what-i-run">What I Run</a> • <a href="#-featured-projects">Projects</a> • <a href="#-writing">Writing</a> • <a href="#-versi-bahasa-indonesia">Bahasa Indonesia</a>
+  <a href="#-what-i-manage">What I Manage</a> • <a href="#-featured-projects">Projects</a> • <a href="#-writing">Writing</a> • <a href="#-versi-bahasa-indonesia">Bahasa Indonesia</a>
 </p>
 
 ---
@@ -38,25 +38,25 @@
 
 ## 👨🏻‍💻 About Me
 
-I am a **UI/UX Designer and Frontend Developer** building **AI-powered web products**, and an Informatics Engineering student at **Universitas Trunojoyo Madura**. I am the **Founder & CEO** of [**Arahin Karier**](https://karier.arahin.biz.id), an ATS CV editor and career service, and [**Arah Karya Visual**](https://karyavisual.arahin.biz.id), a creative studio based in Mojokerto, East Java, Indonesia. I also write at [**ZekkTech**](https://zekktech.biz.id).
+I am a **UI/UX Designer and Frontend Developer** building **AI-powered web products**, and an Informatics Engineering student at **Universitas Trunojoyo Madura**. I manage [**Arahin Karier**](https://karier.arahin.biz.id), an ATS CV editor and career service, and [**Arah Karya Visual**](https://karyavisual.arahin.biz.id), a creative studio based in Mojokerto, East Java, Indonesia. I also write at [**ZekkTech**](https://zekktech.biz.id).
 
 My work combines visual thinking with technical implementation: turning product ideas into clear, responsive interfaces and working web applications. I am open to **internships, collaboration, and freelance opportunities**.
 
 - Based in Mojokerto, East Java, Indonesia
 - Studying Informatics Engineering at Universitas Trunojoyo Madura
-- Founder & CEO of Arahin Karier and Arah Karya Visual
+- Managing Arahin Karier and Arah Karya Visual
 - Interested in UI/UX, frontend development, AI, data, and cloud technology
 - Open to internships, collaboration, and freelance opportunities
 
-## 🏢 What I Run
+## 🏢 What I Manage
 
-| Business | What it does | Start here |
+| Project | What it does | Start here |
 |---|---|---|
 | [**Arahin Karier**](https://karier.arahin.biz.id) | Free ATS CV editor, CV writing, cover letters, and LinkedIn profile cleanup | [Build a CV](https://karier.arahin.biz.id) · [CV services](https://karier.arahin.biz.id/services) |
 | [**Arah Karya Visual (AKV)**](https://karyavisual.arahin.biz.id) | Event bumpers, graphic design, video editing, branding, and websites | [Order an event bumper](https://karyavisual.arahin.biz.id/order-bumper) · [Portfolio](https://karyavisual.arahin.biz.id/portofolio) |
 | [**ZekkTech**](https://zekktech.biz.id) | Indonesian technology blog | [Read the blog](https://zekktech.biz.id/blog) |
 
-AKV was founded together with Lia Nur Khasanah.
+I manage AKV together with Lia Nur Khasanah.
 
 ## 🌟 Featured Projects
 
@@ -201,7 +201,7 @@ Selected articles from [ZekkTech](https://zekktech.biz.id), in Indonesian:
 
 # 🇮🇩 Versi Bahasa Indonesia
 
-Halo, saya **Zakaria Mujur Prasetyo**, UI/UX Designer dan Frontend Developer yang membangun produk web berbasis AI. Saya mahasiswa Teknik Informatika di **Universitas Trunojoyo Madura**, Founder & CEO [**Arahin Karier**](https://karier.arahin.biz.id) dan [**Arah Karya Visual**](https://karyavisual.arahin.biz.id), serta berdomisili di Mojokerto, Jawa Timur.
+Halo, saya **Zakaria Mujur Prasetyo**, UI/UX Designer dan Frontend Developer yang membangun produk web berbasis AI. Saya mahasiswa Teknik Informatika di **Universitas Trunojoyo Madura**, berdomisili di Mojokerto, Jawa Timur, dan mengelola [**Arahin Karier**](https://karier.arahin.biz.id) serta [**Arah Karya Visual**](https://karyavisual.arahin.biz.id).
 
 | Butuh apa? | Buka di sini |
 |---|---|
