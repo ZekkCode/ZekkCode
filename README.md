@@ -7,13 +7,13 @@
 <h1 align="center">Zakaria Mujur Prasetyo</h1>
 
 <p align="center">
-  UI/UX Designer & Frontend Developer · Mojokerto, Indonesia<br />
+  UI/UX Designer & Frontend Developer · Freelancing since 2020 · Mojokerto, Indonesia<br />
   Managing <a href="https://karier.arahin.biz.id"><strong>Arahin Karier</strong></a> and <a href="https://karyavisual.arahin.biz.id"><strong>Arah Karya Visual (AKV)</strong></a>
 </p>
 
 <h3 align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=F7C948&center=true&vCenter=true&width=650&lines=UI%2FUX+Designer+%F0%9F%8E%A8;Frontend+Developer+%F0%9F%92%BB;AI-Powered+Web+Products+%E2%9C%A8;Informatics+Engineering+Student+%F0%9F%8E%93" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=F7C948&center=true&vCenter=true&width=650&lines=UI%2FUX+Designer+%F0%9F%8E%A8;Frontend+Developer+%F0%9F%92%BB;Freelancing+Since+2020+%E2%9C%A8;Informatics+Engineering+Student+%F0%9F%8E%93" alt="Typing SVG" />
   </a>
 </h3>
 
@@ -38,10 +38,11 @@
 
 ## 👨🏻‍💻 About Me
 
-I am a **UI/UX Designer and Frontend Developer** building **AI-powered web products**, and an Informatics Engineering student at **Universitas Trunojoyo Madura**. I manage [**Arahin Karier**](https://karier.arahin.biz.id), an ATS CV editor and career service, and [**Arah Karya Visual**](https://karyavisual.arahin.biz.id), a creative studio based in Mojokerto, East Java, Indonesia. I also write at [**ZekkTech**](https://zekktech.biz.id).
+I am a **UI/UX Designer and Frontend Developer** who has been **freelancing since 2020**, and an Informatics Engineering student at **Universitas Trunojoyo Madura**. I manage [**Arahin Karier**](https://karier.arahin.biz.id), an ATS CV editor and career service, and [**Arah Karya Visual**](https://karyavisual.arahin.biz.id), a creative studio based in Mojokerto, East Java, Indonesia. I also write at [**ZekkTech**](https://zekktech.biz.id).
 
 My work combines visual thinking with technical implementation: turning product ideas into clear, responsive interfaces and working web applications. I am open to **internships, collaboration, and freelance opportunities**.
 
+- Freelancing since 2020
 - Based in Mojokerto, East Java, Indonesia
 - Studying Informatics Engineering at Universitas Trunojoyo Madura
 - Managing Arahin Karier and Arah Karya Visual
@@ -201,7 +202,7 @@ Selected articles from [ZekkTech](https://zekktech.biz.id), in Indonesian:
 
 # 🇮🇩 Versi Bahasa Indonesia
 
-Halo, saya **Zakaria Mujur Prasetyo**, UI/UX Designer dan Frontend Developer yang membangun produk web berbasis AI. Saya mahasiswa Teknik Informatika di **Universitas Trunojoyo Madura**, berdomisili di Mojokerto, Jawa Timur, dan mengelola [**Arahin Karier**](https://karier.arahin.biz.id) serta [**Arah Karya Visual**](https://karyavisual.arahin.biz.id).
+Halo, saya **Zakaria Mujur Prasetyo**, UI/UX Designer dan Frontend Developer yang aktif freelance sejak 2020. Saya mahasiswa Teknik Informatika di **Universitas Trunojoyo Madura**, berdomisili di Mojokerto, Jawa Timur, dan mengelola [**Arahin Karier**](https://karier.arahin.biz.id) serta [**Arah Karya Visual**](https://karyavisual.arahin.biz.id).
 
 | Butuh apa? | Buka di sini |
 |---|---|
